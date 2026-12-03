@@ -1,7 +1,6 @@
 import { AntdRegistry } from "@ant-design/nextjs-registry";
-import { Layout } from "antd";
 import Providers from "@/components/layout/Providers";
-import AppHeader from "@/components/layout/AppHeader";
+import AppShell from "@/components/layout/AppShell";
 import "./globals.css";
 
 export const metadata = {
@@ -16,12 +15,7 @@ export default function RootLayout({ children }) {
       <body>
         <AntdRegistry>
           <Providers>
-            <Layout style={{ minHeight: "100vh" }}>
-              <AppHeader />
-              <Layout.Content className="page-container">
-                {children}
-              </Layout.Content>
-            </Layout>
+            <AppShell>{children}</AppShell>
           </Providers>
         </AntdRegistry>
       </body>
