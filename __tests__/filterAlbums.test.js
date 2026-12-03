@@ -1,4 +1,4 @@
-import { filterAlbums, getGenres } from "@/app/lib/filterAlbums";
+import { filterAlbums, getGenres } from "@/lib/filterAlbums";
 
 const albums = [
   {

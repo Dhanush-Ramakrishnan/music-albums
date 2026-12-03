@@ -1,4 +1,4 @@
-import { normalizeAlbum } from "@/app/lib/itunes";
+import { normalizeAlbum } from "@/lib/itunes";
 
 const rawEntry = {
   "im:name": { label: "Thriller" },
